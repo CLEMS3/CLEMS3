@@ -13,7 +13,6 @@ MAS in Cybersecurity from Illinois Tech (4.0 GPA) · Computer Science engineerin
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [**JailbreakLLM**](https://github.com/CLEMS3/JailbreakLLM) | Closed-loop red-teaming orchestrator: an attacker model generates jailbreaks, a target model is tested, and a judge model scores each attempt against a rubric | Python, LLMs, DigitalOcean |
-| [**Agentic-Jailbreak**](https://github.com/CLEMS3/Agentic-Jailbreak) | Agentic AI that automates jailbreaking across several LLMs | Python |
 | [**ConfidentialML**](https://github.com/CLEMS3/ConfidentialML) | Federated learning under an honest-but-curious threat model: Paillier homomorphic encryption for secure aggregation + differential privacy | Python, Docker Compose |
 | [**SecureShare**](https://github.com/CLEMS3/SecureShare) | End-to-end encrypted file transfer built directly on raw TCP sockets | C++ |
 | [**FHE-Matrix-Multiplication**](https://github.com/CLEMS3/FHE-Matrix-Multiplication) | Encrypted matrix multiplication with fully homomorphic encryption | C++, OpenFHE |
