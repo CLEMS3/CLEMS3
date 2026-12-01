@@ -1,6 +1,6 @@
 # Clément Chapard
 
-**AI security engineer** - LLM red-teaming, privacy-preserving machine learning and cybersecurity.
+**Cybersecurity & AI trust engineer** - LLM red-teaming, privacy-preserving machine learning and cybersecurity.
 
 MAS in Cybersecurity from Illinois Tech (4.0 GPA) · Computer Science engineering degree at INSA Lyon (Feb 2027)
 
